@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Amrita Medical Center | Al Khalidiya, Abu Dhabi</title>
+  <meta name="description" content="Amrita Medical Center in Al Khalidiya, Abu Dhabi. Professional medical care, trusted doctors, modern facilities, and appointment booking." />
+  <meta name="keywords" content="Amrita Medical Center, Al Khalidiya, Abu Dhabi, Medical Center Abu Dhabi, Clinic Al Khalidiya" />
+  <meta name="author" content="Amrita Medical Center" />
+  <meta property="og:title" content="Amrita Medical Center | Al Khalidiya, Abu Dhabi" />
+  <meta property="og:description" content="Clean, trusted, and professional healthcare in Al Khalidiya, Abu Dhabi." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="./assets/medical-center.jpg" />
+  <link rel="icon" href="./assets/logo.png" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            amritaBlue: '#2098D8',
+            amritaDeep: '#308FB8',
+            amritaSky: '#ACDBE8',
+            amritaGrey: '#D5DDE5',
+            ink: '#21272D'
+          }
+        }
+      }
+    }
+  </script>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body class="bg-slate-50 text-ink antialiased">
+  <header class="site-header fixed top-0 left-0 right-0 z-50">
+    <nav class="mx-auto flex max-w-7xl items-center justify-between px-5 py-4 lg:px-8" aria-label="Main navigation">
+      <a href="#home" class="flex items-center gap-3">
+        <img src="./assets/logo.png" alt="Amrita Medical Center logo" class="h-12 w-auto" />
+        <div class="hidden sm:block leading-tight">
+          <p class="font-bold text-ink">Amrita Medical Center</p>
+          <p class="text-xs text-slate-500">Al Khalidiya, Abu Dhabi</p>
+        </div>
+      </a>
+      <button id="menuBtn" class="rounded-xl border border-white/60 bg-white/70 px-3 py-2 text-sm font-semibold md:hidden">Menu</button>
+      <div id="navMenu" class="hidden items-center gap-6 text-sm font-semibold text-slate-700 md:flex">
+        <a href="#services" class="hover:text-amritaBlue">Services</a>
+        <a href="#why" class="hover:text-amritaBlue">Why Us</a>
+        <a href="#contact" class="hover:text-amritaBlue">Contact</a>
+        <a href="#contact" class="rounded-full bg-amritaBlue px-5 py-3 text-white shadow-lg shadow-sky-200 transition hover:bg-amritaDeep">Book Appointment</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="home">
+    <section class="hero-section relative overflow-hidden pt-28 md:pt-36">
+      <div class="absolute inset-0 -z-10 bg-[radial-gradient(circle_at_top_right,#ACDBE8_0,#f8fafc_42%,#ffffff_100%)]"></div>
+      <div class="mx-auto grid max-w-7xl items-center gap-10 px-5 pb-20 lg:grid-cols-2 lg:px-8">
+        <div class="reveal">
+          <span class="inline-flex rounded-full border border-sky-100 bg-white/70 px-4 py-2 text-sm font-semibold text-amritaDeep shadow-sm">Premium healthcare in Abu Dhabi</span>
+          <h1 class="mt-6 text-4xl font-extrabold tracking-tight text-ink sm:text-5xl lg:text-6xl">Trusted care at <span class="text-amritaBlue">Amrita Medical Center</span></h1>
+          <p class="mt-6 max-w-xl text-lg leading-8 text-slate-600">A clean, modern medical center in Al Khalidiya, Abu Dhabi, focused on patient comfort, professional service, and reliable care.</p>
+          <div class="mt-8 flex flex-col gap-3 sm:flex-row">
+            <a href="#contact" class="rounded-full bg-amritaBlue px-7 py-4 text-center font-bold text-white shadow-xl shadow-sky-200 transition hover:-translate-y-1 hover:bg-amritaDeep">Book Appointment</a>
+            <a href="#services" class="rounded-full border border-slate-200 bg-white px-7 py-4 text-center font-bold text-slate-700 transition hover:-translate-y-1 hover:border-amritaBlue">View Services</a>
+          </div>
+        </div>
+
+        <div class="reveal relative">
+          <div id="tiltCard" class="tilt-card medical-glass mx-auto max-w-md rounded-[2rem] p-6 shadow-2xl">
+            <img src="./assets/logo.png" alt="Amrita Medical Center brand mark" class="mx-auto w-52" />
+            <div class="mt-6 overflow-hidden rounded-3xl border border-white/70">
+              <img src="./assets/medical-center.jpg" alt="Amrita Medical Center building in Abu Dhabi" class="h-48 w-full object-cover" />
+            </div>
+          </div>
+          <div id="lottie-medical-animation" class="lottie-placeholder mt-6 rounded-3xl border border-dashed border-amritaBlue/40 bg-white/60 p-5 text-center text-sm text-slate-500">
+            Lottie Placeholder: insert your 3D medical animation JSON here.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="services" class="py-20">
+      <div class="mx-auto max-w-7xl px-5 lg:px-8">
+        <div class="reveal max-w-2xl">
+          <p class="font-bold text-amritaBlue">Our Services</p>
+          <h2 class="mt-3 text-3xl font-extrabold sm:text-4xl">Clean, complete, patient-first care</h2>
+        </div>
+        <div class="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+          <article class="reveal service-card"><span>🩺</span><h3>General Medicine</h3><p>Everyday consultations and reliable primary care.</p></article>
+          <article class="reveal service-card"><span>👨‍👩‍👧</span><h3>Family Care</h3><p>Supportive medical care for adults and children.</p></article>
+          <article class="reveal service-card"><span>💊</span><h3>Pharmacy Access</h3><p>Convenient pharmacy support within the center.</p></article>
+          <article class="reveal service-card"><span>📋</span><h3>Follow-up Care</h3><p>Clear treatment plans and ongoing patient guidance.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="why" class="bg-white py-20">
+      <div class="mx-auto grid max-w-7xl gap-10 px-5 lg:grid-cols-2 lg:px-8">
+        <div class="reveal">
+          <p class="font-bold text-amritaBlue">Why Choose Us</p>
+          <h2 class="mt-3 text-3xl font-extrabold sm:text-4xl">A premium medical experience built on trust</h2>
+          <p class="mt-5 text-slate-600">From the first call to follow-up care, the website design reflects a calm, professional, and high-end medical identity.</p>
+        </div>
+        <div class="grid gap-4">
+          <div class="reveal feature-box"><strong>Modern location</strong><span>Located in Al Khalidiya, Abu Dhabi.</span></div>
+          <div class="reveal feature-box"><strong>Professional brand feel</strong><span>Clean blues, soft greys, glass effects, and medical spacing.</span></div>
+          <div class="reveal feature-box"><strong>Bilingual-ready</strong><span>Structured for future Arabic RTL implementation.</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="py-20">
+      <div class="mx-auto max-w-7xl px-5 lg:px-8">
+        <div class="reveal mb-10 text-center">
+          <p class="font-bold text-amritaBlue">Contact</p>
+          <h2 class="mt-3 text-3xl font-extrabold sm:text-4xl">Book your appointment</h2>
+          <p class="mt-4 text-slate-600">Amrita Medical Center, Al Khalidiya, Abu Dhabi</p>
+        </div>
+        <div class="grid gap-6 lg:grid-cols-2">
+          <div class="reveal medical-glass rounded-[2rem] p-8">
+            <h3 class="text-2xl font-bold">Get in touch</h3>
+            <p class="mt-3 text-slate-600">Use this section for your phone number, WhatsApp, email, and working hours.</p>
+            <div class="mt-6 space-y-3 text-slate-700">
+              <p><strong>Location:</strong> Al Khalidiya, Abu Dhabi, UAE</p>
+              <p><strong>Phone:</strong> +971 XX XXX XXXX</p>
+              <p><strong>Email:</strong> info@amritamedicalcenter.ae</p>
+            </div>
+          </div>
+          <div class="reveal overflow-hidden rounded-[2rem] border border-slate-200 shadow-xl">
+            <iframe title="Google Map - Al Khalidiya Abu Dhabi" src="https://www.google.com/maps?q=Al%20Khalidiya%2C%20Abu%20Dhabi%2C%20United%20Arab%20Emirates&output=embed" width="100%" height="380" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="border-t border-slate-200 bg-white py-8 text-center text-sm text-slate-500">
+    <p>© <span id="year"></span> Amrita Medical Center. All rights reserved.</p>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="./script.js"></script>
+</body>
+</html>
